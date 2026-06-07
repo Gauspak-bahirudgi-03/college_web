@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>BIGCE</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="media.css">
+        <link rel="stylesheet" href="http://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"> <img src="images/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">PROGRAMS</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+         
+        <h1>About Us</h1>
+
+    </section>
+
+
+    <!---------------------------------------------------about us content------------------------------------------------->
+<section class="about-us">
+    <div class="row">
+        <div class="about-col">
+            <h1>Bharat Ratna Indira Gandhi Collage and Engineering  </h1>
+            <p>Welcome to Bharat Ratna Indira Gandhi College of Engineering (BIGCE), Solapur, Maharashtra—one of the premier engineering institutions in the state. At BIGCE, we offer a unique Bio Medical Engineering program, available in only two colleges in Maharashtra, along with comprehensive degree courses in Civil, Mechanical, Computer Science & Engineering, Electronics & Telecommunication, and Information Technology. Our state-of-the-art facilities, experienced faculty, and commitment to excellence provide an unparalleled educational experience, preparing our students to lead and innovate in their chosen fields.</p>
+            <a href="https://bigce.in/" class="btn red-btn">COLLAGE MAIN WEBSITE</a>
+        </div>
+        <div class="about-col">
+            <img src="images/about.jpg" >
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-----------------------Footer -------------------------------->
+
+<section class="footer">
+    <h4>About Us</h4>
+    <p>Every organization, , which will allow you to manage your workforce anytime, at all times. These systems will ultimately <br> allow you to better manage resources</p>
+
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+        <i class="fa fa-whatsapp"></i>
+    </div>
+    <p class="end">This Is Made  <i class="fa fa-heart-o"></i>By GAUSPAK BAHIRUDGI</p>
+</section>
+
+
+
+
+<!-----Java script for Media------->
+    <script>
+        var navLinks=document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right="0";
+        }
+        function hideMenu(){
+            navLinks.style.right="-200px";   
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+

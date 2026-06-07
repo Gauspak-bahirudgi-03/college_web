@@ -1,0 +1,131 @@
+nav .fa{
+    display: none;
+}
+html {
+    box-sizing: border-box;
+    font-family: sans-serif;
+    line-height: 1.15;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    -ms-overflow-style: scrollbar;
+    -webkit-tap-highlight-color: transparent;
+}
+
+@Media(max-width:700px){
+    
+    .text-box h1{
+        font-size: 20px;
+    }
+    
+    .text-box p{
+        font-size: 11px;
+    }
+    
+    .nav-links ul li{        
+        display:block;
+    }
+    .nav-links {
+        position:fixed;
+        background: #f44336;
+        height: 100vh;
+        width: 200px;
+        top:0;
+        right:-200px;
+        text-align: left;
+        z-index: 2;
+        transition: 1s;
+    }
+    nav .fa{
+        display: block;
+        color: #fff;
+        margin: 10px;
+        font-size:22px;
+        cursor: pointer;
+    }
+   
+    .nav-links ul{
+        padding: 30px;
+    }
+}
+
+/*---------------------Course--------------*/
+@Media(max-width:700px){
+.row{
+    flex-direction: column;
+}
+}
+
+
+/*---------------------Reviews--------------------*/
+
+@Media(max-width:700px){
+    .testimonial-col img{
+        margin-left: 0px;
+        margin-right: 15px;
+    }
+    
+}
+
+
+/*---------------------call for action --------------------*/
+
+@Media(max-width:700px){
+    .cta h1{
+        font-size:24px;
+        
+    }
+}
+
+
+
+
+/*-----------------------------------------------------Blog Page------------------------------------*/
+
+@Media(max-width:700px){
+    .sub-header h1{
+        font-size: 24px;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .col-md-12 h3 {
+        font-size: 20px;
+    }
+}
+*,::after,::before {
+    box-sizing: inherit;
+}
+@media (min-width: 700px) {
+    .col-md-12 {
+        -ms-flex: 0 0 100%;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+
+@media (min-width: 700px) {
+    .col-md-3 {
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+}
+
+@media (min-width: 700px) {
+    .container {
+        max-width: 680px;
+    }
+}
+@media (max-width: 700px) {
+    .data-card {
+        max-width: 100%;
+        padding: 1em;
+        text-align: center;
+    }
+}
+
+@media (max-width: 700px) {
+    .data-card h3 {
+        font-size: 2em !important;
+    }
+}
